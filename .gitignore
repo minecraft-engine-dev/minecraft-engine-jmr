@@ -1,0 +1,13 @@
+target/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.log
+*.tmp
+out.log
+err.log
